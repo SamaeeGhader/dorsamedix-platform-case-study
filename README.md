@@ -1,4 +1,13 @@
 # Dorsamedix
+
+<!-- DORSAMEDIX-BRAND-INTRO-START -->
+> **Dorsamedix: Health is the most precious pearl of life; caring for it is a commitment worth keeping.**
+>
+> [Live website](https://ariadr.ir/)
+>
+> The name begins with Dorsa, inspired by the Persian word Dorr (دُر), meaning a precious pearl or gem. Dorsamedix is the new brand identity of the product previously presented as Ariadr. The existing public website remains available at [ariadr.ir](https://ariadr.ir/).
+<!-- DORSAMEDIX-BRAND-INTRO-END -->
+
 ### Healthcare Practice Management Platform
 
 **Dorsamedix** is a healthcare software project focused on bringing essential medical-practice workflows together in one digital platform.
