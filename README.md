@@ -1,5 +1,8 @@
 # Dorsamedix
 
+> **Dorsamedix: Health is the most precious pearl of life; caring for this gem is our most valuable commitment.**
+
+
 <!-- DORSAMEDIX-BRAND-INTRO-START -->
 > **Dorsamedix: Health is the most precious pearl of life; caring for it is a commitment worth keeping.**
 >
